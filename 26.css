@@ -1,0 +1,52 @@
+body{
+    background-color:rgba(255, 213, 4, 0.652) ;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+   /* display: flex; */
+   text-align: center;
+   align-items: center;
+   box-shadow: 0px 2px 8px rgb(113, 111, 111);
+   border-radius: 5px;
+   color: rgb(33, 33, 34);
+   background-color: rgb(255, 255, 255);
+   padding-bottom:5px ;
+   width: 40%;
+}
+.resetbtn{
+    padding-bottom:5px ;
+}
+
+
+h1{
+    color: rgb(10 77 228);
+
+}
+
+#resetbtn{
+    padding: 3px;
+    color: #f7fefa;
+    background-color: #55ed22;
+    border-radius: 5px;
+}
+
+#starterTimer{
+    padding: 3px;
+    color: #f7fefa;
+    background-color: #55ed22;
+    border-radius: 5px;
+    
+}
+
+
+
+
+
+
+
+
+
+
